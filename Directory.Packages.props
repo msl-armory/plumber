@@ -12,9 +12,9 @@
 		<PackageVersion Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="11.0.1" />
 		<PackageVersion Include="Microsoft.Extensions.Configuration.Json" Version="11.0.1" />
 		<PackageVersion Include="Microsoft.Extensions.Configuration.UserSecrets" Version="11.0.1" />
-		<PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
+		<PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
 		<PackageVersion Include="Microsoft.Extensions.Diagnostics.Abstractions" Version="11.0.1" />
-		<PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.0" />
+		<PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.1" />
 		<PackageVersion Include="Microsoft.Extensions.Options" Version="11.0.1" />
 		<PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="11.0.0" />
 		<PackageVersion Include="Ulid" Version="1.4.1" />
@@ -32,8 +32,8 @@
 
 		<!-- OpenTelemetry SDK for the sample (the library instruments via the BCL ActivitySource/Meter
 		     and does not reference these; collecting/exporting telemetry is a consumer concern) -->
-		<PackageVersion Include="OpenTelemetry" Version="1.21.0" />
-		<PackageVersion Include="OpenTelemetry.Exporter.InMemory" Version="1.21.0" />
+		<PackageVersion Include="OpenTelemetry" Version="1.22.0" />
+		<PackageVersion Include="OpenTelemetry.Exporter.InMemory" Version="1.22.0" />
 
 		<!-- Test infrastructure -->
 		<PackageVersion Include="coverlet.collector" Version="10.0.1" />
