@@ -56,5 +56,11 @@ A Plumber application has four pieces: a builder, the handler it builds, one or 
 - **Looking for a specific scenario?** Browse the recipes — AWS Lambda, Azure Functions, queue consumers, webhooks, and more — from the [wiki home](https://github.com/msl-armory/plumber/wiki).
 - **Migrating from an earlier version?** See [Migration](https://github.com/msl-armory/plumber/wiki/Migration). v5 makes no breaking changes; v4 and v3 are covered with before-and-after examples.
 
+## Contributing
+
+[CONTRIBUTING](https://github.com/msl-armory/plumber/blob/main/CONTRIBUTING.md) says how to build and test Plumber, and what a pull request needs. Report a vulnerability privately, as [SECURITY](https://github.com/msl-armory/plumber/blob/main/SECURITY.md) describes.
+
+[ARCHITECTURE](https://github.com/msl-armory/plumber/blob/main/ARCHITECTURE.md) explains how the parts fit together. [GOVERNANCE](https://github.com/msl-armory/plumber/blob/main/GOVERNANCE.md) says how decisions are made, and [ACCESSIBILITY](https://github.com/msl-armory/plumber/blob/main/ACCESSIBILITY.md) says how to report a barrier. Everyone who takes part follows the [code of conduct](https://github.com/msl-armory/plumber/blob/main/CODE_OF_CONDUCT.md).
+
 ---
 [Repository](https://github.com/msl-armory/plumber) · [NuGet — Pipeline](https://www.nuget.org/packages/MSL.Plumber.Pipeline/) · [NuGet — Testing](https://www.nuget.org/packages/MSL.Plumber.Pipeline.Testing/) · [MIT License](https://github.com/msl-armory/plumber/blob/main/LICENSE) · [Report an issue](https://github.com/msl-armory/plumber/issues)
