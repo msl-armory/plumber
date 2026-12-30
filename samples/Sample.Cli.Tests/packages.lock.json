@@ -331,7 +331,7 @@
           "Microsoft.Extensions.DependencyInjection": "[11.0.1, )",
           "Microsoft.Extensions.Diagnostics.Abstractions": "[11.0.1, )",
           "Microsoft.Extensions.Logging": "[11.0.1, )",
-          "Ulid": "[1.4.1, )"
+          "Ulid": "[2.0.1, )"
         }
       },
       "MSL.Plumber.Pipeline.Testing": {
@@ -528,9 +528,9 @@
       },
       "Ulid": {
         "type": "CentralTransitive",
-        "requested": "[1.4.1, )",
-        "resolved": "1.4.1",
-        "contentHash": "V6crLJ8a29raWeNwxYGfH9RTKA3H0nR0D9LAGzN3KtEsbiiaWkUjDor6OT5Oz7pxCK+NaY2hu2FLoYEOa8oCkA=="
+        "requested": "[2.0.1, )",
+        "resolved": "2.0.1",
+        "contentHash": "pOIsBPg8uzB0KO0z0XcqjOaxlj4GGGX/iTPN1uKV+b8qsl7Rv2Gyc6RFR/QSRZdOOdVST74J/BGzNqbs0cKdrg=="
       },
       "xunit.v3.assert": {
         "type": "CentralTransitive",
